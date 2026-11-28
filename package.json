@@ -1,6 +1,6 @@
 {
   "name": "slidev-kit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Slidev themes + rule/overflow checks + deck scaffolding for Claude-assisted presentations",
   "type": "module",

@@ -29,7 +29,7 @@ export const LAYOUTS = {
     props: ['image', 'video', 'credit', 'wide'],
     media: true,
     h1: { chars: 28, lines: 1 },
-    ul: { chars: 80, wideChars: 60, lines: 2, totalLines: 7, items: [1, 5] },
+    ul: { chars: 72, wideChars: 54, lines: 2, totalLines: 7, items: [1, 5] },
     credit: { chars: 60 },
   },
   'figure': {
@@ -42,7 +42,7 @@ export const LAYOUTS = {
     props: [],
     h1: { chars: 20, lines: 2 },
     h2: { chars: 45, lines: 1, items: [2, 3] },
-    p: { chars: 60, lines: 1 },
+    p: { chars: 54, lines: 1 },
     ol: { totalLines: 14, items: [1, 4] },
   },
 }

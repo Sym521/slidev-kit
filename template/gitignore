@@ -3,3 +3,4 @@ exports/
 dist/
 .slidev/
 .DS_Store
+*:Zone.Identifier

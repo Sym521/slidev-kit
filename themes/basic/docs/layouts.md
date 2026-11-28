@@ -120,7 +120,7 @@ credit: Author, A. (2021).  # optional
 | Slot | Normal | `wide: true` |
 |---|---|---|
 | title | ≤ 28 chars, 1 line | ≤ 28 chars, 1 line |
-| bullets | 1–5 items, each ≤ 80 chars (≤ 2 lines) | 1–5 items, each ≤ 60 chars (≤ 2 lines) |
+| bullets | 1–5 items, each ≤ 72 chars (≤ 2 lines) | 1–5 items, each ≤ 54 chars (≤ 2 lines) |
 | total bullet lines | ≤ 7 | ≤ 7 |
 | credit | ≤ 60 chars | ≤ 60 chars |
 
@@ -183,7 +183,7 @@ layout: side-title
 | Slot | Limit |
 |---|---|
 | title | ≤ 20 chars, ≤ 2 lines |
-| key points | 2–3 groups; `##` heading ≤ 45 chars (1 line), text ≤ 60 chars (1 line) |
+| key points | 2–3 groups; `##` heading ≤ 45 chars (1 line), text ≤ 54 chars (1 line) |
 | references | 1–4 items, total ≤ 14 lines (≈ 75 chars per line) — split into two slides if longer |
 
 Numbers `[1].` are generated automatically; write a normal `1.` list.
